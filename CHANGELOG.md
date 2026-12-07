@@ -9,6 +9,13 @@
 * Let cookstyle decide which files to lint ([#35](https://github.com/test-kitchen/kitchen-vro/pull/35)) ([c252779](https://github.com/test-kitchen/kitchen-vro/commit/c252779))
 * Docs: rewrite README for new users and split contributor docs ([#36](https://github.com/test-kitchen/kitchen-vro/pull/36)) ([c32f1a3](https://github.com/test-kitchen/kitchen-vro/commit/c32f1a3))
 
+## [1.2.5](https://github.com/test-kitchen/kitchen-vro/compare/v1.2.4...v1.2.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* allow Test Kitchen 5 ([197dbbf](https://github.com/test-kitchen/kitchen-vro/commit/197dbbfdd35e61619af9b08e87bdf14d38c2ca43))
+
 ## [1.2.4](https://github.com/test-kitchen/kitchen-vro/compare/v1.2.3...v1.2.4) (2026-08-24)
 
 
